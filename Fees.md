@@ -1,1 +1,0 @@
-Oracle fees wiki
