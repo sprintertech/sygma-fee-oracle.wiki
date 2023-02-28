@@ -72,10 +72,12 @@ Signature of entire fee estimate message - signed by Fee Oracle identity key.
 
 ### EVM context
 
+When the destination network (domain) is an EVM-based chain, the following properties apply:
+
 ```
-ber * 10^18:  uint256                   // BER
-ter * 10^18:  uint256                   // TER
-dstGasPrice:  uint256                   // 
+ber * 10^18:  uint256                   //
+ter * 10^18:  uint256                   // 
+dstGasPrice:  uint256                   // ** 
 expiresAt:    uint256                   // 
 fromDomainID: uint8 encoded as uint256  // 
 toDomainID:   uint8 encoded as uint256  // 
@@ -83,14 +85,20 @@ resourceID:   bytes32                   //
 msgGasLimit:  uint256 (not used)        // 
 sig:          bytes(65 bytes)           // 
 ```
+
 #### dstGasPrice
+In this context, the `dstGasPrice` property is interpreted as the gas price on the destination network (chain).
+
+> Example: On Ethereum, this property represents the number of gwei per unit of gas that needs to be paid for the transaction to likely be executed on the destination chain.
 
 ### Substrate context
 
+When the destination network (domain) is an Substrate-based chain, the following properties apply:
+
 ```
-ber * 10^18:  uint256                   // BER
-ter * 10^18:  uint256                   // TER
-finalFee:     uint256                   // 
+ber * 10^18:  uint256                   //
+ter * 10^18:  uint256                   //
+finalFee:     uint256                   // **
 expiresAt:    uint256                   // 
 fromDomainID: uint8 encoded as uint256  // 
 toDomainID:   uint8 encoded as uint256  //
@@ -100,3 +108,13 @@ sig:          bytes(65 bytes)           //
 ```
 
 #### finalFee
+In this context, the `finalFee` property is interpreted as
+
+> Example: 
+
+### Generic messaging context
+
+#### msgGasLimit
+In this context, the `msgGasLimit` property is interpreted as
+
+> Example: 
