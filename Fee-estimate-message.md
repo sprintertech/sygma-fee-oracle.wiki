@@ -45,14 +45,14 @@ Signature of entire fee estimate message - signed by Fee Oracle identity key.
 ber * 10^18:  uint256                   // BER
 ter * 10^18:  uint256                   // TER
 dstGasPrice:  uint256                   // 
-expiresAt:    uint256                   // timestamp until this fee ticket is considered valid
-fromDomainID: uint8 encoded as uint256  // source domain identifier
-toDomainID:   uint8 encoded as uint256  // destination domain identifier
-resourceID:   bytes32                   // unique resource identifier
+expiresAt:    uint256                   // 
+fromDomainID: uint8 encoded as uint256  // 
+toDomainID:   uint8 encoded as uint256  // 
+resourceID:   bytes32                   // 
 msgGasLimit:  uint256 (not used)        // 
-sig:          bytes(65 bytes)           // signature
+sig:          bytes(65 bytes)           // 
 ```
-
+##### dstGasPrice
 
 ### Substrate context
 
@@ -60,10 +60,12 @@ sig:          bytes(65 bytes)           // signature
 ber * 10^18:  uint256                   // BER
 ter * 10^18:  uint256                   // TER
 finalFee:     uint256                   // 
-expiresAt:    uint256                   // timestamp until this fee ticket is considered valid
-fromDomainID: uint8 encoded as uint256  // source domain identifier
-toDomainID:   uint8 encoded as uint256  // destination domain identifier
-resourceID:   bytes32                   // unique resource identifier
+expiresAt:    uint256                   // 
+fromDomainID: uint8 encoded as uint256  // 
+toDomainID:   uint8 encoded as uint256  //
+resourceID:   bytes32                   // 
 msgGasLimit:  uint256 (not used)        // 
-sig:          bytes(65 bytes)           // signature
+sig:          bytes(65 bytes)           // 
 ```
+
+##### finalFee
