@@ -11,31 +11,31 @@ Base Effective Rate (BER) is the rate between the base currencies of source and 
 
 *This is a floating-point number represented by `uint256` and has a fixed precision of 18.*
 
-##### ter
+#### ter
 Token Effective Rate is the rate between the provided token (specified as the resourceID) and the base currency on the destination network (domain).
 
 > Example: If we are requesting a fee estimate to pay the fee in UNI tokens when bridging from Polygon to Ethereum, TER would indicate the current ratio of UNI/ETH
 
 *This is a floating-point number represented by `uint256` and has a fixed precision of 18.*
 
-##### expiresAt
+#### expiresAt
 This property is a Unix timestamp that specifies the point in time until which the fee estimate is considered valid.
 
 ##### fromDomainID / toDomainID
 
 These properties define source and destination networks (domains) for the issued fee estimate.
 
-##### resourceID
+#### resourceID
 
 This property defines resource being bridged for the issued fee estimate.
 
-##### msgGasLimit
+#### msgGasLimit
 
 This property defines the maximum amount of gas units that should be spent on execution.
 
 > msgGasLimit parameter is only being used for generic message requests 
 
-##### sig
+#### sig
 
 Signature of entire fee estimate message - signed by Fee Oracle identity key.
 
@@ -52,7 +52,7 @@ resourceID:   bytes32                   //
 msgGasLimit:  uint256 (not used)        // 
 sig:          bytes(65 bytes)           // 
 ```
-##### dstGasPrice
+#### dstGasPrice
 
 ### Substrate context
 
@@ -68,4 +68,4 @@ msgGasLimit:  uint256 (not used)        //
 sig:          bytes(65 bytes)           // 
 ```
 
-##### finalFee
+#### finalFee
