@@ -28,3 +28,4 @@ resourceID:   bytes32                   // unique resource identifier
 msgGasLimit:  uint256 (not used)        // 
 sig:          bytes(65 bytes)           // signature
 ```
+> msgGasLimit - this parameter is only being used for generic message requests 
