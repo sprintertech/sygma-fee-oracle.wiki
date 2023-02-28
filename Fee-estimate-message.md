@@ -4,7 +4,7 @@ Different properties of a fee estimate message may have varying meanings based o
 
 ### Message properties
 
-##### ber
+#### ber
 Base Effective Rate (BER) is the rate between the base currencies of source and destination networks (domains). 
 
 > Example: If we are requesting a fee estimate to bridge from Polygon to Ethereum, BER would indicate the current ratio of MATIC/ETH
@@ -21,7 +21,7 @@ Token Effective Rate is the rate between the provided token (specified as the re
 #### expiresAt
 This property is a Unix timestamp that specifies the point in time until which the fee estimate is considered valid.
 
-##### fromDomainID / toDomainID
+#### fromDomainID / toDomainID
 
 These properties define source and destination networks (domains) for the issued fee estimate.
 
