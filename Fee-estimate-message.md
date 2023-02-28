@@ -1,3 +1,4 @@
+
 # Fee estimate message
 
 Different properties of a fee estimate message may have varying meanings based on their context. A description of each context is provided below.
@@ -89,7 +90,7 @@ sig:          bytes(65 bytes)           //
 #### dstGasPrice
 In this context, the `dstGasPrice` property is interpreted as the gas price on the destination network (chain).
 
-> Example: On Ethereum, this property represents the number of gwei per unit of gas that needs to be paid for the transaction to likely be executed on the destination chain.
+> Example: On Ethereum, this property represents the number of wei per unit of gas that needs to be paid for the transaction to likely be executed on the destination chain.
 
 ### Substrate context
 
@@ -108,13 +109,13 @@ sig:          bytes(65 bytes)           //
 ```
 
 #### finalFee
-In this context, the `finalFee` property is interpreted as
+In this context, the `finalFee` property is interpreted as an inclusion fee that is required for extrinsic to be invoked.
 
-> Example: 
+For more information on what inclusion fee is in context of Substrate check out their [documentation](https://docs.substrate.io/build/tx-weights-fees/).
 
 ### Generic messaging context
 
-#### msgGasLimit
-In this context, the `msgGasLimit` property is interpreted as
+When the user is bridging a generic message, the `msgGasLimit` property is used and interpreted. In all other cases, this property is ignored.
 
-> Example: 
+#### msgGasLimit
+In this context, the `msgGasLimit` property is the maximum amount of gas units that should be spent on the execution.
